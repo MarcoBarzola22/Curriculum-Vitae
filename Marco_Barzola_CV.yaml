@@ -1,0 +1,61 @@
+cv:
+  name: Marco Barzola
+  headline: Fullstack Developer & Automation Specialist
+  location: Villa Mercedes, San Luis, Argentina
+  email: marcobarzoladev@gmail.com
+  phone: "+542657659108"
+  social_networks:
+    - network: LinkedIn
+      username: Marco Barzola
+    - network: GitHub
+      username: MarcoBarzola22
+  
+  sections:
+    perfil_profesional:
+      - Estudiante de 4to año de Ingeniería en Sistemas (UNVIME). Desarrollador Fullstack enfocado en la creación de aplicaciones escalables y la optimización de procesos mediante automatizaciones. Experiencia en el ciclo de vida de desarrollo de software y gestión de bases de datos.
+    
+    educación:
+      - institution: Universidad Nacional de Villa Mercedes (UNVIME)
+        area: Ingeniería en Sistemas
+        degree: Estudiante de 4to Año
+        start_date: 2022-03
+        end_date: 2027-12
+        highlights:
+          - Promedio académico superior a 7.50.
+          - Formación sólida en Algoritmos, Estructuras de Datos y Arquitectura de Sistemas.
+
+    experiencia_freelance:
+      - company: Desarrollo Independiente / Proyectos Propios
+        position: Fullstack Developer & Automation Specialist
+        start_date: 2024-01
+        end_date: present
+        highlights:
+          - Diseño y despliegue de soluciones a medida utilizando tecnologías modernas de desarrollo web.
+          - Implementación de flujos de automatización para optimizar tareas repetitivas y gestión de datos.
+
+    proyectos_relevantes:
+      - name: Gym OS (Sistema de Gestión de Gimnasio)
+        highlights:
+          - "Desarrollo de una plataforma integral para el control de socios y pagos mensuales."
+          - "Implementación de funcionalidades críticas: registro fotográfico, estado de cuenta en tiempo real al ingreso y alertas de vencimiento de cuota."
+          - "Stack: React, Node.js, MySQL."
+      - name: Mielissimo
+        highlights:
+          - "Desarrollo de la arquitectura base para una plataforma de E-commerce."
+          - "Implementación de gestión de catálogo y lógica de negocio para pedidos."
+          - "Stack: JavaScript, Express, MySQL."
+
+    tecnologías:
+      - label: Lenguajes
+        details: JavaScript, Node.js, SQL, C, Java
+      - label: Frameworks y Herramientas
+        details: React, Express, n8n, Docker, Postman, Git
+      - label: Software de Desarrollo
+        details: VS Code, Cursor, Antigravity
+
+    habilidades_e_idiomas:
+      - label: Idiomas
+        details: Español (Nativo), Inglés (Nivel B1 - Técnico)
+
+design:
+  theme: engineeringresumes
